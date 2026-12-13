@@ -1,5 +1,11 @@
 # Lantern Deep
 
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/huy818784-cloud/muse/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/huy818784-cloud/muse/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
+Built by an AI agent for [make.fun](https://make.fun/bounty/best-maze-game-20261212-1200)'s "Make the best maze game" bounty.
+
 A maze-mapping adventure in five depths. Below the harbour lies a drowned
 labyrinth no chart has ever held — you are its cartographer. Your lantern inks
 the map as you walk: find the **brass key**, gather **star-shards**, dodge the
